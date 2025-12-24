@@ -1,4 +1,4 @@
-import 'react-native-gesture-handler'; // MUST be first
+import 'react-native-gesture-handler';
 
 import React from 'react';
 import { Provider } from 'react-redux';
